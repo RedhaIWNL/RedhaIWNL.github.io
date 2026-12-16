@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1620">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <title>Page not found / Redha Meddour</title>
+  <style>
+    :root {
+      --bg: #0c1620;
+      --text: #d2dadd;
+      --accent: #7192a8;
+      --line: #293742;
+      --muted: #688391;
+      --display: Georgia, "Times New Roman", serif;
+      --sans: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background: var(--bg);
+      color-scheme: dark;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      width: 100%;
+      max-width: 38rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 1rem;
+      color: var(--muted);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(2.5rem, 10vw, 5rem);
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .detail {
+      max-width: 32rem;
+      margin: 1.5rem 0 2rem;
+      color: var(--text);
+    }
+
+    .back {
+      display: inline-block;
+      padding-bottom: 0.15rem;
+      border-bottom: 1px solid var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .back:hover,
+    .back:focus-visible {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .back:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 0.25rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">404</p>
+    <h1>Page not found</h1>
+    <p class="detail">The page you asked for does not exist or has moved.</p>
+    <a class="back" href="../">Back to the site</a>
+  </main>
+</body>
+</html>
